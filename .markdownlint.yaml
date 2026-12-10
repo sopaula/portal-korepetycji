@@ -1,1 +1,4 @@
-MD013: false
+MD013: false   # długie linie
+MD041: false   # pierwsza linia nie musi być nagłówkiem (szablon PR)
+MD024:
+  siblings_only: true   # powtarzające się nagłówki w różnych sekcjach

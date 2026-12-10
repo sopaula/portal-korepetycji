@@ -73,7 +73,7 @@ W MVP chcę skupić się na prywatnych notatkach korepetytora. Udostępnianie ma
 ## 3. Interesariusze
 
 | Rola | Co robi? | Kto płaci? | Jakie informacje są potrzebne? |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Korepetytor | Organizuje i prowadzi zajęcia, zapisuje notatki, kontroluje płatności | Otrzymuje wynagrodzenie | Kalendarz, kartoteki uczniów, historia lekcji, notatki i rozliczenia |
 | Uczeń pełnoletni | Uczestniczy w zajęciach, może sam ustalać terminy | Może płacić sam lub korzystać z pomocy rodzica | Terminy swoich lekcji i informacje o rozliczeniach |
 | Uczeń niepełnoletni | Uczestniczy w zajęciach, czasami sam uzgadnia terminy | Najczęściej rodzic lub opiekun | Terminy i informacje o własnych zajęciach |
@@ -81,15 +81,15 @@ W MVP chcę skupić się na prywatnych notatkach korepetytora. Udostępnianie ma
 
 ### Przypadki wymagające uwzględnienia
 
-**Przypadek 1 - pełnoletni uczeń sam płaci za zajęcia**
+#### Przypadek 1 - pełnoletni uczeń sam płaci za zajęcia
 
 Pełnoletni uczeń sam kontaktuje się z korepetytorem, ustala terminy i opłaca lekcje. W systemie jest zapisany zarówno jako uczeń, jak i płatnik.
 
-**Przypadek 2 - rodzic płaci za zajęcia dwojga dzieci**
+#### Przypadek 2 - rodzic płaci za zajęcia dwojga dzieci
 
 Rodzic opłaca korepetycje dwojga dzieci. Każde dziecko ma osobną kartotekę, terminy i historię lekcji, ale oboje są przypisani do tego samego płatnika.
 
-**Przypadek 3 - uczeń umawia lekcje, a rodzic za nie płaci**
+#### Przypadek 3 - uczeń umawia lekcje, a rodzic za nie płaci
 
 Uczeń samodzielnie kontaktuje się z korepetytorem i ustala terminy. Za zajęcia płaci jednak rodzic, dlatego w kartotece trzeba rozróżnić ucznia od płatnika.
 

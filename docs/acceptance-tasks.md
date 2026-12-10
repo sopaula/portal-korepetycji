@@ -11,7 +11,7 @@ Nie mam pomiarów czasu z obecnego procesu. W wywiadach pytałam o konkretne syt
 ## 2. Zadanie 1 - umówienie lekcji
 
 | | |
-|---|---|
+| --- | --- |
 | **Kto** | Korepetytor |
 | **Punkt startu** | Korepetytor ustalił z uczennicą termin w komunikatorze i otwiera panel aplikacji (jest zalogowany) |
 | **Koniec** | Lekcja jest zapisana w kalendarzu albo korepetytor dostał informację o kolizji z datą konfliktu |
@@ -28,7 +28,7 @@ Warianty do sprawdzenia:
 ## 3. Zadanie 2 - odnalezienie należności
 
 | | |
-|---|---|
+| --- | --- |
 | **Kto** | Korepetytor |
 | **Punkt startu** | Rodzic (fikcyjna Ewa Testowa) pisze „ile jestem winna za dziewczynki?”. Korepetytor otwiera panel |
 | **Koniec** | Korepetytor podaje kwotę i listę nieopłaconych lekcji Ali i Oli |
@@ -41,7 +41,7 @@ Warianty do sprawdzenia:
 Plan praktyk zakłada, że to zadanie wykonuje uczeń albo opiekun, który sprawdza swój termin. W MVP uczniowie i rodzice nie mają kont, więc zadanie wykonuje korepetytor, gdy uczeń o termin zapyta.
 
 | | |
-|---|---|
+| --- | --- |
 | **Kto** | Korepetytor (w imieniu ucznia) |
 | **Punkt startu** | Uczennica (fikcyjna Ola) pisze „kiedy mamy następne zajęcia?”. Korepetytor otwiera panel |
 | **Koniec** | Korepetytor podaje datę i godzinę najbliższej lekcji Oli |

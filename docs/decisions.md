@@ -9,7 +9,7 @@ Część zasad została ustalona z opiekunem na podstawie `brief.md` i `domain-r
 ## 2. Decyzje ustalone z opiekunem
 
 | Pytanie | Decyzja | Status |
-|---|---|---|
+| --- | --- | --- |
 | Kto korzysta z aplikacji w MVP? | Tylko korepetytor. Uczniowie i rodzice nie mają osobnego logowania | Zatwierdzone |
 | Czy jeden płatnik może być przypisany do kilku uczniów? | Tak, każdy uczeń ma osobną kartotekę i rozliczenia | Zatwierdzone |
 | Czy uczniowie mogą sami zmieniać terminy w aplikacji? | Nie, zmiany wprowadza korepetytor | Zatwierdzone |
@@ -56,7 +56,7 @@ Część zasad została ustalona z opiekunem na podstawie `brief.md` i `domain-r
 
 ## 3. Uzasadnienie wybranych rozwiązań
 
-### PostgreSQL zamiast SQLite
+### PostgreSQL zamiast SQLite (2026-12-07)
 
 Decyzja opiekuna: PostgreSQL uruchamiany lokalnie przez `docker-compose.yml`.
 
@@ -158,7 +158,7 @@ Konkretny hosting ustalę z opiekunem przed wdrożeniem.
 Załącznik B opisuje rozliczenia trochę inaczej niż mój model. Te różnice opiekun zaakceptował razem z modelem danych. Zapisuję je, żeby było jasne, że to wybór, a nie przeoczenie.
 
 | Załącznik B | Mój model w MVP | Dlaczego | Co tracę |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Wpłaty tylko dopisywane, bez edycji i usuwania | Korepetytor może poprawić albo usunąć błędną wpłatę. Lekcje odpinają się przez `ON DELETE SET NULL` | Prostsze poprawianie pomyłek, bez osobnych wpisów korygujących | Po usunięciu nie ma śladu, że wpłata była. Nie widać historii poprawek |
 | Status opłacenia wyliczany z wpłat | Lekcja jest opłacona, jeśli ma `payment_id`. Status nie jest osobnym polem, tylko wynika z tego powiązania | Bez wpłat częściowych jedna lekcja ma najwyżej jedną wpłatę, więc wystarczy klucz obcy | Nie da się rozliczyć jednej lekcji kilkoma wpłatami |
 
@@ -202,7 +202,7 @@ W panelu korepetytora będą widoczne najbliższe lekcje i zadania wymagające u
 
 Nie będzie wniosków uczniów ani automatycznych przypomnień SMS lub e-mail.
 
-### Baza danych
+### Baza danych (2026-12-07)
 
 Zamiast SQLite używam PostgreSQL, zgodnie z zaleceniem opiekuna. Uzasadnienie jest w sekcji 3.
 

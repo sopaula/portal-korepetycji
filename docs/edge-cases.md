@@ -1,11 +1,11 @@
 # Przypadki brzegowe
- 
+
 > Zgodnie z planem projektu- listę przypadków przygotowało AI na podstawie `domain-rules.md` (bez danych osobowych). Każdy z nich oceniam sama.
- 
+
 Oceny: **przyjmuję** (dopisuję regułę albo kryterium do Issue), **odrzucam** (nie dotyczy albo już obsłużone), **po MVP** (ma sens, ale później).
- 
+
 | Nr | Przypadek | Ocena | Uzasadnienie |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | Dwie lekcje się stykają: 16:00-17:00 i 17:00-18:00 | przyjmuję | To nie jest kolizja. Sprawdzam przedziały półotwarte (`start < inny_end` i `end > inny_start`). Dopisuję do historii 2 |
 | 2 | Odwołaną lekcję przywracam do `zaplanowana`, a w jej czasie jest już inna lekcja | przyjmuję | Odwołana nie blokuje terminu, więc przy przywracaniu trzeba znowu sprawdzić kolizje |
 | 3 | Seria przechodzi przez zmianę czasu z letniego na zimowy | przyjmuję | Lekcja o 17:00 ma zostać o 17:00 czasu lokalnego. Serię generuję w strefie Europe/Warsaw i dodaję test |
@@ -22,5 +22,3 @@ Oceny: **przyjmuję** (dopisuję regułę albo kryterium do Issue), **odrzucam**
 | 14 | Lekcja grupowa, dwoje uczniów naraz | po MVP | Model zakłada jednego ucznia na lekcję. W wywiadach nie było zajęć grupowych |
 | 15 | Rabat dla rodzeństwa | odrzucam | Korepetytor może ustawić niższą stawkę w kartotece albo poprawić cenę lekcji, więc osobna funkcja nie jest potrzebna |
 | 16 | Uczeń w innej strefie czasowej | odrzucam | Jeden korepetytor i lekcje w jego czasie lokalnym. W wywiadach nie było takiej sytuacji |
-
- 

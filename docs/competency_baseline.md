@@ -3,7 +3,7 @@
 Ocena umiejętności na początku projektu, do uzupełnienia przez opiekuna na podstawie zadania diagnostycznego i rozmowy.
 
 | Obszar | Poziom startowy |
-|---|---|
+| --- | --- |
 | Problem i wymagania | Do oceny |
 | UX i interfejs | Do oceny |
 | Frontend | Do oceny |

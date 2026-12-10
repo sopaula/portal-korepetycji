@@ -292,7 +292,7 @@ Rozliczenia wyglądają różnie. Część osób płaci po każdej lekcji, a cz�
 ### Różnice między korepetytorami
 
 | Obszar | Korepetytor nr 1 | Korepetytor nr 2 |
-|---|---|---|
+| --- | --- | --- |
 | Terminy | 1-2 razy w tygodniu | Raz w tygodniu |
 | Płatności | Po każdej lekcji | Raz w miesiącu |
 | Późne odwołanie | Płatne przy odwołaniu poniżej 24 h | Bezpłatne |
